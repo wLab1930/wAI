@@ -7,7 +7,7 @@
 * **原生架构与极致轻量**：原生 Windows 桌面开发，单执行文件体积仅约 15 MB，冷启动迅速、内存占用低，并支持高 DPI 缩放自适应。
 * **多平台对话批量导入**：支持一键批量导入 DeepSeek、ChatGPT、Gemini、Claude、千问等平台的官方导出数据。
 * **智能富文本剪贴板归档**：支持随时新建对话与自定义文件夹，并在任意对话中手动追加单条问答；复制回答即可自动识别并转换为结构化 Markdown（支持代码块、标题、链接与深度思考过程折叠）。
-* **全库检索、大纲跳转与批量归类**：支持全库关键词检索与正文高亮定位；右侧问题大纲支持快速跳转与 Ctrl/Shift 多选拖拽跨会话归类；左侧对话列表支持置顶与多种实用排序。
+* **全库检索、大纲跳转与批量归类**：支持全库关键词检索与正文高亮定位；右侧问题大纲支持快速跳转与多选拖拽跨会话归类；左侧对话列表支持置顶与多种实用排序。
 * **完整打包导出与 10 国语言支持**：支持单对话导出为 Markdown，以及全库（含本地图片与目录索引）一键打包导出为 ZIP 压缩包；内置 10 种语言自动匹配与实时热切换。
 
 ### 📦 下载与版本说明
@@ -29,7 +29,7 @@
 * **Native Performance & Compact Footprint**: Built as a native Windows desktop application (~15 MB), offering instant startup, low memory footprint, and full High-DPI scaling support.
 * **Multi-Platform Batch Import**: One-click batch import of official data exports from DeepSeek, ChatGPT, Gemini, Claude, and Qwen.
 * **Smart Rich-Text Clipboard Archiving**: Create sessions and folders flexibly and manually append Q&As anytime; simply copy any response to automatically convert it into clean Markdown (preserving code blocks, headings, links, and collapsible deep-thinking sections).
-* **Full-Text Search, Outline & Organization**: Full-database keyword search with in-text highlighting; interactive right-side question outline supporting quick jump and Ctrl/Shift multi-select drag-and-drop across sessions; pinning and multiple sorting options on the left navigation tree.
+* **Full-Text Search, Outline & Organization**: Full-database keyword search with in-text highlighting; interactive right-side question outline supporting quick jump and multi-select drag-and-drop across sessions; pinning and multiple sorting options on the left navigation tree.
 * **Complete Export & 10 Languages**: Export individual sessions as Markdown or the entire knowledge base (with local images and folder index) as a ZIP archive; built-in 10 languages with automatic OS detection and instant hot-switching.
 
 ### 📦 Downloads & Editions
