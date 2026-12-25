@@ -31,7 +31,7 @@
 
 # 🎉 wAI Local Knowledge Base v1.0.0 Initial Release
 
-**wAI** is a 100% local, strongly encrypted native Windows desktop AI knowledge base manager (~15 MB), built to help you archive, search, and organize your AI conversations and Q&A records safely and efficiently.
+**wAI** is a 100% local, strongly encrypted native Windows desktop AI knowledge base manager (~15 MB), built to help you archive, search, and organize your AI sessions and Q&A records safely and efficiently.
 
 ### ✨ Key Features
 * **100% Local & Strong Privacy Protection**: All conversations and images are stored in a locally encrypted database with zero cloud uploads, complete with recovery key support and local encrypted backups.
