@@ -14,9 +14,7 @@
 <p align="center">
   <img src="https://github.com/user-attachments/assets/c7f2dc8a-140b-49d8-a62b-6ac8e832e518" width="850" alt="wAI 中文主界面" />
 </p>
-
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/c0a903cb-e5b2-4fb7-82c1-d9810e888166" height="250" alt="纯本地加密登录" />
   <img src="https://github.com/user-attachments/assets/65722fb2-a8b1-449a-968f-b9e48b71b33e" height="250" alt="多平台一键导入" />
   <img src="https://github.com/user-attachments/assets/820f67ea-4b38-4bd8-be32-8603b254dba2" height="250" alt="多国语言实时切换" />
 </p>
