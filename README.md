@@ -8,7 +8,18 @@
 * **多平台对话批量导入**：支持一键批量导入 DeepSeek、ChatGPT、Gemini、Claude、千问等平台的官方导出数据。
 * **智能富文本剪贴板归档**：支持随时新建对话与自定义文件夹，并在任意对话中手动追加单条问答；复制回答即可自动识别并转换为结构化 Markdown（支持代码块、标题、链接与深度思考过程折叠）。
 * **全库检索、大纲跳转与批量归类**：支持全库关键词检索与正文高亮定位；右侧问题大纲支持快速跳转与多选拖拽跨会话归类；左侧对话列表支持置顶与多种实用排序。
-* **完整打包导出与 10 国语言支持**：支持单对话导出为 Markdown，以及全库（含本地图片与目录索引）一键打包导出为 ZIP 压缩包；内置 10 种语言自动匹配与实时热切换。
+* **完整打包导出与多国语言支持**：支持单对话导出为 Markdown，以及全库（含本地图片与目录索引）一键打包导出为 ZIP 压缩包；内置 10 种语言自动匹配与实时热切换。
+
+### 🖼 界面预览
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c7f2dc8a-140b-49d8-a62b-6ac8e832e518" width="850" alt="wAI 中文主界面" />
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c0a903cb-e5b2-4fb7-82c1-d9810e888166" height="250" alt="纯本地加密登录" />
+  <img src="https://github.com/user-attachments/assets/65722fb2-a8b1-449a-968f-b9e48b71b33e" height="250" alt="多平台一键导入" />
+  <img src="https://github.com/user-attachments/assets/820f67ea-4b38-4bd8-be32-8603b254dba2" height="250" alt="多国语言实时切换" />
+</p>
 
 ### 📦 下载与版本说明
 * **wAI_Free.exe（GitHub 免费版）**：免费开放使用，包含完整本地加密、多平台导入、检索与导出功能（有效消息存储配额上限详见软件内提示）。
@@ -31,6 +42,11 @@
 * **Smart Rich-Text Clipboard Archiving**: Create sessions and folders flexibly and manually append Q&As anytime; simply copy any response to automatically convert it into clean Markdown (preserving code blocks, headings, links, and collapsible deep-thinking sections).
 * **Full-Text Search, Outline & Organization**: Full-database keyword search with in-text highlighting; interactive right-side question outline supporting quick jump and multi-select drag-and-drop across sessions; pinning and multiple sorting options on the left navigation tree.
 * **Complete Export & 10 Languages**: Export individual sessions as Markdown or the entire knowledge base (with local images and folder index) as a ZIP archive; built-in 10 languages with automatic OS detection and instant hot-switching.
+
+### 🖼 Screenshots
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/81ceab80-781e-4b59-b55b-fb134eb3cc2f" width="850" alt="wAI English Main Interface" />
+</p>
 
 ### 📦 Downloads & Editions
 * **wAI_Free.exe (GitHub Free Edition)**: Free to use with full local encryption, multi-platform import, search, and export features (see in-app notice for active message quota limits).
